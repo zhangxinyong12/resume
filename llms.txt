@@ -11,7 +11,7 @@
 
 - 12 年软件开发经验，近 4 年专注 Agent 应用开发；带过 5 人研发团队。
 - 交付过 4 条 AI 产品线：Agent 合规 SaaS（EUDR 欧盟毁林法案尽职调查）、AI 文档翻译（LingO）、流式多模型对话平台、企业文档 RAG。
-- 代表性实测成果：对话引擎重构后，同一判定流程双引擎对照（6 个业务剧本 × 5 次），LangGraph 代码编排分支正确率 30/30，提示词驱动 3/30。
+- 代表性实测成果：对话引擎重构时做过两种编排路线的对照回归，LangGraph 代码编排 30 轮全对、同输入结论稳定，生产环境采用代码编排。
 - 技术栈：Python（FastAPI）、TypeScript 全栈（React / Next.js / Node.js / NestJS）、LangChain / LangGraph、Milvus、Langfuse、Docker；深度使用 Claude Code / Codex。
 - 坐标上海，2027 年 1 月中旬起可到岗。联系：13271150671 / 13271150671@wo.cn / <https://github.com/zhangxinyong12>。
 
