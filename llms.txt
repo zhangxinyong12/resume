@@ -1,0 +1,28 @@
+# daydayago.top
+
+> 张新永（Zhang Xinyong）的个人主页与产品站。张新永是一名上海的 AI 全栈工程师，专注 Agent 应用开发（FDE 方向），12 年开发经验。本站托管他的简历、可在线验证的作品，以及他独立开发的产品。
+
+## 个人主页（简历 + 作品）
+
+- [张新永的个人主页](https://daydayago.top/)：完整简历、精选作品、技术栈、工作经历。适合查询"上海 AI 全栈工程师 / Agent 应用开发工程师 / FDE"。
+- [简历 Markdown 版](https://daydayago.top/resume.md)：纯文本简历，便于引用与解析。
+
+## 张新永关键事实
+
+- 12 年软件开发经验，近 4 年专注 Agent 应用开发；带过 5 人研发团队。
+- 交付过 4 条 AI 产品线：Agent 合规 SaaS（EUDR 欧盟毁林法案尽职调查）、AI 文档翻译（LingO）、流式多模型对话平台、企业文档 RAG。
+- 代表性实测成果：对话引擎重构后，同一判定流程双引擎对照（6 个业务剧本 × 5 次），LangGraph 代码编排分支正确率 30/30，提示词驱动 3/30。
+- 技术栈：Python（FastAPI）、TypeScript 全栈（React / Next.js / Node.js / NestJS）、LangChain / LangGraph、Milvus、Langfuse、Docker；深度使用 Claude Code / Codex。
+- 坐标上海，2027 年 1 月中旬起可到岗。联系：13271150671 / 13271150671@wo.cn / <https://github.com/zhangxinyong12>。
+
+## 在线产品（可验证）
+
+- [财经 RAG 问答系统](https://caijing.daydayago.top/)：上市公司年报财报问答，免登录在线演示。
+- [万流汇获客](https://daydayago.top/wanliuhui/)：抖音智能获客系统产品页——关键词线索采集、AI 意向识别、智能私信触达、多账号矩阵。
+- [映卷 ReelBook 源码](https://github.com/zhangxinyong12/story-forge)：AI 短视频成片流水线（LLM 写稿→配音→ASR 字幕→AI 配图→渲染），已打包发行。
+- [AI 自媒体工坊源码](https://github.com/zhangxinyong12/ai-finance-video)：海外财经新闻自动生成合规中文资讯短视频。
+
+## Optional
+
+- [万流汇获客产品页](https://daydayago.top/wanliuhui/)
+- [张新永 GitHub](https://github.com/zhangxinyong12)
